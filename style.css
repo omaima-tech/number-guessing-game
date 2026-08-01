@@ -1,0 +1,135 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #69b055 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  color: #333333;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-2px);
+}
+
+
+h1 {
+  font-size: 1.8rem;
+  text-transform: capitalize;
+  margin-bottom: 12px;
+  color: #2d3748;
+}
+
+#instruction {
+  font-size: 1rem;
+  color: #718096;
+  margin-bottom: 24px;
+}
+
+#result {
+  font-size: 1.1rem;
+  font-weight: 600;
+  min-height: 28px; /* Prevents layout jump when text appears */
+  margin: 18px 0;
+  word-wrap: break-word;
+}
+
+
+input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+
+
+input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.25);
+}
+
+button {
+  width: 100%;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #764ba2;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-transform: capitalize;
+  transition: background-color 0.2s ease, transform 0.1s ease, opacity 0.2s ease;
+}
+
+button:hover {
+  background-color: #764ba2;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+button:disabled {
+  background-color: #cbd5e0;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Restart Button Variant */
+#restart {
+  background-color: #48bb78;
+  margin-top: 10px;
+}
+
+#restart:hover {
+  background-color: #38a169;
+}
+
+/* ==========================================
+   5. Responsive Styles (Mobile & Small Screens)
+   ========================================== */
+@media (max-width: 480px) {
+  .container {
+    padding: 30px 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  #instruction {
+    font-size: 0.9rem;
+  }
+
+  input[type="number"], 
+  button {
+    font-size: 0.95rem;
+    padding: 10px 14px;
+  }
+}
